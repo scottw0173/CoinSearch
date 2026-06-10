@@ -1,0 +1,9 @@
+# Binaries
+*.exe
+*.out
+
+# Go build cache
+/bin/
+
+#env file
+.env
